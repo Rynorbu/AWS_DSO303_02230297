@@ -57,6 +57,8 @@ Key ideas:
 
 ## 4. System Architecture / Design
 
+![Step 1](assets/arch.png)
+
 **How it works in simple words:**
 
 1. **Source:** I zip the app (now with a `Dockerfile`) and upload it to the versioned bucket.

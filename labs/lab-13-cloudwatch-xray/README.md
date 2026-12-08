@@ -62,6 +62,8 @@ Key ideas:
 
 ## 4. System Architecture / Design
 
+![Step 1](assets/arch.png)
+
 **How it works in simple words:**
 
 1. **Upload:** a transcript arrives in `usms-student-data`, and S3 calls `usms-transcript-notifier` through its `live` alias.

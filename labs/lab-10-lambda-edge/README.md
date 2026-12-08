@@ -64,6 +64,8 @@ This lab was done on **Floci**. Floci stores the CloudFront distribution but doe
 
 ## 4. System Architecture / Design
 
+![Step 1](assets/arch.png)
+
 **How it works in simple words:**
 
 1. **Download path:** a student's request reaches CloudFront → **`usms-edge-viewer-request:1`** lower-cases the URL and checks the student header. No header → **403**, stop. Header present → continue → CloudFront gets the file from **`usms-student-data`** → **`usms-edge-origin-response:1`** adds the security and cache headers → the response is cached and returned.

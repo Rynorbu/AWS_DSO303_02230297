@@ -63,6 +63,8 @@ This lab was done on **Floci**. Floci accepts CodeBuild and CodePipeline, but it
 
 ## 4. System Architecture / Design
 
+![Step 1](assets/arch.png)
+
 **How it works in simple words:**
 
 1. **Source:** I zip `labs/lab-11-cicd/app/` (with `buildspec.yml` at the root) and upload it to `s3://usms-pipeline-artifacts/source/usms-enrolment-src.zip`. Every upload creates a **new version**.
